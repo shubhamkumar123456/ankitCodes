@@ -18,4 +18,15 @@
 // stages in git -->   untracked    --> tracked(file added)  --> push
 
 
+// upload your local repository code to online github commands --> 
+// a) git init
+// b) git add .
+// c)git commit -m "first commit"
+// d) paste your github reository code here -->
+// git branch -M main
+// git remote add origin https://github.com/shubhamkumar123456/ankitCodes.git
+// git push -u origin main
+
+
+
 // online platform -->upload
