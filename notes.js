@@ -30,3 +30,8 @@
 
 
 // online platform -->upload,
+
+key = import.META.env.VAL
+key = process.env.VAL
+
+
